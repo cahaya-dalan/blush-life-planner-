@@ -1,6 +1,6 @@
 {
-  "name": "My Blush Planner",
-  "short_name": "Blush Planner",
+  "name": "My Blush Life Planner",
+  "short_name": "My Blush Life Planner",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
